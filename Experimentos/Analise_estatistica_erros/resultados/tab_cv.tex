@@ -1,0 +1,36 @@
+        \multicolumn{4}{|c|}{\textbf{PrejudiceWhatsApp.Br Dataset} (Friedman $\chi^2$ = 27.40, $p$ $<$ 0.001; CD = 4.70)} \\
+        \hline
+        TupiBERTBase (fine-tuned) & $0.901 \pm 0.008$ & 1.2 & -- \\
+        \hline
+        HateBR BERT (fine-tuned) & $0.896 \pm 0.003$ & 2.0 & 0.239 \\
+        \hline
+        BERTweetBR (fine-tuned) & $0.884 \pm 0.019$ & 4.0 & 0.205 \\
+        \hline
+        TF-IDF unigrams+bigrams (GB) & $0.877 \pm 0.020$ & 4.4 & 0.190 \\
+        \hline
+        TF-IDF unigrams + PrejudicePT-br words (SGD) & $0.869 \pm 0.011$ & 5.2 & 0.015 \\
+        \hline
+        BoW unigrams (LR) & $0.867 \pm 0.018$ & 5.2 & 0.190 \\
+        \hline
+        BoW unigrams+bigrams + PrejudicePT-br words (LR) & $0.864 \pm 0.017$ & 6.0 & 0.190 \\
+        \hline
+        PrejudicePT-br words only (LinearSVC) & $0.811 \pm 0.014$ & 8.0 & $<$0.001 \\
+        \hline
+        \multicolumn{4}{|c|}{\textbf{PrejudiceTelegram.Br Dataset} (Friedman $\chi^2$ = 29.73, $p$ $<$ 0.001; CD = 4.70)} \\
+        \hline
+        HateBR BERT (fine-tuned) & $0.876 \pm 0.019$ & 2.2 & -- \\
+        \hline
+        TupiBERTBase (fine-tuned) & $0.876 \pm 0.012$ & 1.8 & 1.000 \\
+        \hline
+        BERTweetBR (fine-tuned) & $0.871 \pm 0.023$ & 2.6 & 1.000 \\
+        \hline
+        BoW unigrams + PrejudicePT-br words (GB) & $0.856 \pm 0.018$ & 4.2 & 0.400 \\
+        \hline
+        BoW unigrams (GB) & $0.854 \pm 0.019$ & 5.4 & 0.400 \\
+        \hline
+        TF-IDF unigrams+bigrams (GB) & $0.852 \pm 0.022$ & 4.8 & 0.400 \\
+        \hline
+        TF-IDF unigrams + PrejudicePT-br words (SGD) & $0.805 \pm 0.030$ & 7.0 & 0.064 \\
+        \hline
+        PrejudicePT-br words only (MNB) & $0.713 \pm 0.020$ & 8.0 & 0.002 \\
+        \hline
