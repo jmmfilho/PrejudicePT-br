@@ -1,0 +1,198 @@
+{
+ "wpp": {
+  "means": {
+   "TupiBERTBase (fine-tuned)": 0.9009,
+   "HateBR BERT (fine-tuned)": 0.8959,
+   "BERTweetBR (fine-tuned)": 0.8842,
+   "TF-IDF uni+bi (GB)": 0.8766,
+   "TF-IDF uni + Dic842 (SGD)": 0.8686,
+   "BoW uni (LR)": 0.8666,
+   "BoW uni+bi + Dic842 (LSVM)": 0.8643,
+   "Dic842 only (LinearSVC)": 0.811
+  },
+  "std": {
+   "BoW uni (LR)": 0.0175,
+   "BoW uni+bi + Dic842 (LSVM)": 0.0087,
+   "Dic842 only (LinearSVC)": 0.0142,
+   "TF-IDF uni + Dic842 (SGD)": 0.0111,
+   "TF-IDF uni+bi (GB)": 0.0195,
+   "TupiBERTBase (fine-tuned)": 0.0081,
+   "HateBR BERT (fine-tuned)": 0.003,
+   "BERTweetBR (fine-tuned)": 0.0194
+  },
+  "friedman": {
+   "chi2": 27.133333333333326,
+   "p": 0.0003153555935083214
+  },
+  "avg_rank": {
+   "TupiBERTBase (fine-tuned)": 1.2,
+   "HateBR BERT (fine-tuned)": 2.0,
+   "BERTweetBR (fine-tuned)": 4.0,
+   "TF-IDF uni+bi (GB)": 4.4,
+   "TF-IDF uni + Dic842 (SGD)": 5.2,
+   "BoW uni (LR)": 5.6,
+   "BoW uni+bi + Dic842 (LSVM)": 5.6,
+   "Dic842 only (LinearSVC)": 8.0
+  },
+  "CD": 4.695605008941873,
+  "best": "TupiBERTBase (fine-tuned)",
+  "best_vs_others": [
+   {
+    "other": "HateBR BERT (fine-tuned)",
+    "diff": 0.0051,
+    "t": 1.382,
+    "p": 0.2391,
+    "p_holm": 0.2391
+   },
+   {
+    "other": "BERTweetBR (fine-tuned)",
+    "diff": 0.0168,
+    "t": 2.11,
+    "p": 0.1025,
+    "p_holm": 0.205
+   },
+   {
+    "other": "TF-IDF uni+bi (GB)",
+    "diff": 0.0243,
+    "t": 2.675,
+    "p": 0.0555,
+    "p_holm": 0.1666
+   },
+   {
+    "other": "TF-IDF uni + Dic842 (SGD)",
+    "diff": 0.0323,
+    "t": 6.757,
+    "p": 0.0025,
+    "p_holm": 0.015
+   },
+   {
+    "other": "BoW uni (LR)",
+    "diff": 0.0344,
+    "t": 2.997,
+    "p": 0.04,
+    "p_holm": 0.1602
+   },
+   {
+    "other": "BoW uni+bi + Dic842 (LSVM)",
+    "diff": 0.0367,
+    "t": 4.987,
+    "p": 0.0076,
+    "p_holm": 0.0378
+   },
+   {
+    "other": "Dic842 only (LinearSVC)",
+    "diff": 0.09,
+    "t": 19.857,
+    "p": 0.0,
+    "p_holm": 0.0003
+   }
+  ],
+  "best_classical": "TF-IDF uni+bi (GB)",
+  "best_bert": "TupiBERTBase (fine-tuned)",
+  "bert_vs_classical": {
+   "diff": 0.02431788585308514,
+   "t": 2.6749235130519318,
+   "p": 0.055520837771436383
+  },
+  "nemenyi_best_classical_vs_best_bert": 0.4374815666369829,
+  "llmset_best_llm": "DeepSeek dictionary"
+ },
+ "telegram": {
+  "means": {
+   "HateBR BERT (fine-tuned)": 0.8759,
+   "TupiBERTBase (fine-tuned)": 0.8757,
+   "BERTweetBR (fine-tuned)": 0.8709,
+   "BoW uni + Dic842 (GB)": 0.8558,
+   "BoW uni (GB)": 0.8536,
+   "TF-IDF uni+bi (GB)": 0.8516,
+   "TF-IDF uni + Dic842 (SGD)": 0.8052,
+   "Dic842 only (MNB)": 0.7126
+  },
+  "std": {
+   "BoW uni (GB)": 0.0189,
+   "BoW uni + Dic842 (GB)": 0.0183,
+   "Dic842 only (MNB)": 0.0197,
+   "TF-IDF uni + Dic842 (SGD)": 0.0296,
+   "TF-IDF uni+bi (GB)": 0.0219,
+   "TupiBERTBase (fine-tuned)": 0.0123,
+   "HateBR BERT (fine-tuned)": 0.0185,
+   "BERTweetBR (fine-tuned)": 0.0226
+  },
+  "friedman": {
+   "chi2": 29.73333333333332,
+   "p": 0.00010627094733470109
+  },
+  "avg_rank": {
+   "TupiBERTBase (fine-tuned)": 1.8,
+   "HateBR BERT (fine-tuned)": 2.2,
+   "BERTweetBR (fine-tuned)": 2.6,
+   "BoW uni + Dic842 (GB)": 4.2,
+   "TF-IDF uni+bi (GB)": 4.8,
+   "BoW uni (GB)": 5.4,
+   "TF-IDF uni + Dic842 (SGD)": 7.0,
+   "Dic842 only (MNB)": 8.0
+  },
+  "CD": 4.695605008941873,
+  "best": "HateBR BERT (fine-tuned)",
+  "best_vs_others": [
+   {
+    "other": "TupiBERTBase (fine-tuned)",
+    "diff": 0.0003,
+    "t": 0.027,
+    "p": 0.9796,
+    "p_holm": 1.0
+   },
+   {
+    "other": "BERTweetBR (fine-tuned)",
+    "diff": 0.005,
+    "t": 0.451,
+    "p": 0.6753,
+    "p_holm": 1.0
+   },
+   {
+    "other": "BoW uni + Dic842 (GB)",
+    "diff": 0.0201,
+    "t": 2.109,
+    "p": 0.1026,
+    "p_holm": 0.3996
+   },
+   {
+    "other": "BoW uni (GB)",
+    "diff": 0.0224,
+    "t": 2.166,
+    "p": 0.0962,
+    "p_holm": 0.3996
+   },
+   {
+    "other": "TF-IDF uni+bi (GB)",
+    "diff": 0.0243,
+    "t": 2.334,
+    "p": 0.0799,
+    "p_holm": 0.3996
+   },
+   {
+    "other": "TF-IDF uni + Dic842 (SGD)",
+    "diff": 0.0707,
+    "t": 4.524,
+    "p": 0.0106,
+    "p_holm": 0.0638
+   },
+   {
+    "other": "Dic842 only (MNB)",
+    "diff": 0.1633,
+    "t": 12.868,
+    "p": 0.0002,
+    "p_holm": 0.0015
+   }
+  ],
+  "best_classical": "BoW uni + Dic842 (GB)",
+  "best_bert": "HateBR BERT (fine-tuned)",
+  "bert_vs_classical": {
+   "diff": 0.020088093462784506,
+   "t": 2.1092378579891577,
+   "p": 0.10257857793664442
+  },
+  "nemenyi_best_classical_vs_best_bert": 0.9025247848675533,
+  "llmset_best_llm": "DeepSeek role"
+ }
+}
