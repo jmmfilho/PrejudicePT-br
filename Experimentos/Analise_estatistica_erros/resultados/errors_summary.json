@@ -1,0 +1,146 @@
+{
+ "wpp": {
+  "best_classical": "TF-IDF uni+bi (GB)",
+  "pos_explicit_n": 1307,
+  "pos_explicit_recall": 0.8423871461361897,
+  "pos_implicit_n": 193,
+  "pos_implicit_recall": 0.6580310880829016,
+  "fisher_p_recall_explicit_vs_implicit": 1.0190913200533492e-08,
+  "neg_with_dicwords_n": 1162,
+  "neg_with_dicwords_fpr": 0.05679862306368331,
+  "neg_without_dicwords_n": 338,
+  "neg_without_dicwords_fpr": 0.020710059171597635,
+  "fisher_p_fpr_dic_vs_nodic": 0.005821782926393599,
+  "recall_by_category": {
+   "Ableism": {
+    "n": 390,
+    "recall": 0.956
+   },
+   "Fatphobia": {
+    "n": 27,
+    "recall": 0.778
+   },
+   "Religious intolerance": {
+    "n": 273,
+    "recall": 0.652
+   },
+   "LGBTQ+ phobia": {
+    "n": 109,
+    "recall": 0.789
+   },
+   "Misogyny": {
+    "n": 155,
+    "recall": 0.806
+   },
+   "Xenophobia": {
+    "n": 119,
+    "recall": 0.815
+   },
+   "Racism": {
+    "n": 109,
+    "recall": 0.817
+   },
+   "Ageism": {
+    "n": 19,
+    "recall": 0.789
+   },
+   "Political prejudice": {
+    "n": 754,
+    "recall": 0.85
+   }
+  },
+  "median_tokens_errors": 23.0,
+  "median_tokens_correct": 23.0,
+  "length_mwu_p": 0.30695950706642827,
+  "llmset": {
+   "both_correct": 459,
+   "only_classical_correct": 68,
+   "only_llm_correct": 54,
+   "both_wrong": 19,
+   "recall_explicit_classical": 0.8195488721804511,
+   "recall_explicit_llm": 0.8383458646616542,
+   "fpr_explicit_classical": 0.05106382978723404,
+   "fpr_explicit_llm": 0.1276595744680851,
+   "n_pos_explicit": 266,
+   "n_neg_explicit": 235,
+   "recall_implicit_classical": 0.6764705882352942,
+   "recall_implicit_llm": 0.9117647058823529,
+   "fpr_implicit_classical": 0.03076923076923077,
+   "fpr_implicit_llm": 0.16923076923076924,
+   "n_pos_implicit": 34,
+   "n_neg_implicit": 65
+  }
+ },
+ "telegram": {
+  "best_classical": "BoW uni + Dic842 (GB)",
+  "pos_explicit_n": 1282,
+  "pos_explicit_recall": 0.8073322932917316,
+  "pos_implicit_n": 218,
+  "pos_implicit_recall": 0.7247706422018348,
+  "fisher_p_recall_explicit_vs_implicit": 0.0064209645116576845,
+  "neg_with_dicwords_n": 1162,
+  "neg_with_dicwords_fpr": 0.07056798623063683,
+  "neg_without_dicwords_n": 338,
+  "neg_without_dicwords_fpr": 0.038461538461538464,
+  "fisher_p_fpr_dic_vs_nodic": 0.03127116353206244,
+  "recall_by_category": {
+   "Ableism": {
+    "n": 129,
+    "recall": 0.752
+   },
+   "Fatphobia": {
+    "n": 38,
+    "recall": 0.763
+   },
+   "Religious intolerance": {
+    "n": 430,
+    "recall": 0.744
+   },
+   "LGBTQ+ phobia": {
+    "n": 39,
+    "recall": 0.641
+   },
+   "Misogyny": {
+    "n": 134,
+    "recall": 0.769
+   },
+   "Xenophobia": {
+    "n": 80,
+    "recall": 0.738
+   },
+   "Racism": {
+    "n": 176,
+    "recall": 0.761
+   },
+   "Ageism": {
+    "n": 28,
+    "recall": 0.821
+   },
+   "Political prejudice": {
+    "n": 976,
+    "recall": 0.871
+   }
+  },
+  "median_tokens_errors": 34.5,
+  "median_tokens_correct": 37.0,
+  "length_mwu_p": 0.11871682935165026,
+  "llmset": {
+   "both_correct": 438,
+   "only_classical_correct": 91,
+   "only_llm_correct": 48,
+   "both_wrong": 23,
+   "recall_explicit_classical": 0.8247011952191236,
+   "recall_explicit_llm": 0.8725099601593626,
+   "fpr_explicit_classical": 0.047619047619047616,
+   "fpr_explicit_llm": 0.23809523809523808,
+   "n_pos_explicit": 251,
+   "n_neg_explicit": 231,
+   "recall_implicit_classical": 0.7755102040816326,
+   "recall_implicit_llm": 0.8979591836734694,
+   "fpr_implicit_classical": 0.07246376811594203,
+   "fpr_implicit_llm": 0.3188405797101449,
+   "n_pos_implicit": 49,
+   "n_neg_implicit": 69
+  }
+ }
+}
